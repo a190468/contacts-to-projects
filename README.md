@@ -14,11 +14,11 @@ Feito para quem atende vários clientes ao mesmo tempo, como vendas, pré-vendas
 
 ## Baixar e instalar
 
-Abra a página de [Releases](../../releases/latest) e baixe o arquivo do seu sistema.
+Baixe o arquivo do seu sistema, na pasta [app](app).
 
 **macOS**
 
-1. Baixe **`Contacts-v2.20.7-macOS-arm64.zip`** e descompacte.
+1. Baixe **[Contacts-v2.20.7-macOS-arm64.zip](app/Contacts-v2.20.7-macOS-arm64.zip?raw=true)** e descompacte.
 2. Mova o **Contacts.app** para uma pasta sua, onde o app possa gravar o banco de dados.
 3. Abra o app. Como ele não é notarizado pela Apple (assinatura *ad-hoc*), o macOS pode bloquear a primeira abertura. Para liberar:
    - vá em **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; **ou**
@@ -26,7 +26,7 @@ Abra a página de [Releases](../../releases/latest) e baixe o arquivo do seu sis
 
 **Windows**
 
-1. Baixe **`Contacts-v2.20.7-Windows-x64.zip`** e descompacte a pasta inteira.
+1. Baixe **[Contacts-v2.20.7-Windows-x64.zip](app/Contacts-v2.20.7-Windows-x64.zip?raw=true)** e descompacte a pasta inteira.
 2. Execute **`Contacts.exe`**. *A versão para Windows ainda não foi testada.*
 
 **Conferir o download (SHA-256):**
