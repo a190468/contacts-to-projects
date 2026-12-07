@@ -2,6 +2,14 @@
 
 Aplicativo desktop para acompanhar projetos de clientes: atividades, histórico, oportunidades, contatos, arquivos e planos de ação.
 
+## Demonstração
+
+![Demonstração do aplicativo com dados fictícios](video/demo.gif)
+
+Para ver em alta resolução, [baixe o vídeo MP4](video/Contacts-to-Projects-demo.mp4?raw=true).
+
+## Conteúdo
+
 | Conteúdo | Arquivo |
 |---|---|
 | Manual do usuário | [MANUAL.md](MANUAL.md) |
