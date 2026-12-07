@@ -8,7 +8,7 @@ App gratuito para macOS e Windows que **reúne os projetos dos seus clientes em 
 
 Feito para quem atende vários clientes ao mesmo tempo, como vendas, pré-vendas e consultoria, e quer acompanhar **o que fazer, com quem e até quando**.
 
-> **Versão atual:** 2.20.7 · **Requisito:** macOS 11 ou mais novo (Apple Silicon) ou Windows 64 bits · **Idiomas:** português e inglês · **Licença:** Apache 2.0
+> **Versão atual:** 2.20.9 · **Requisito:** macOS 11 ou mais novo (Apple Silicon) ou Windows 64 bits · **Idiomas:** português e inglês · **Licença:** Apache 2.0
 
 ---
 
@@ -18,7 +18,7 @@ Baixe o arquivo do seu sistema, na pasta [app](app).
 
 **macOS**
 
-1. Baixe **[Contacts-v2.20.7-macOS-arm64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.7-macOS-arm64.zip)** e descompacte.
+1. Baixe **[Contacts-v2.20.9-macOS-arm64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.9-macOS-arm64.zip)** e descompacte.
 2. Mova o **Contacts.app** para uma pasta sua, onde o app possa gravar o banco de dados.
 3. Abra o app. Como ele não é notarizado pela Apple (assinatura *ad-hoc*), o macOS pode bloquear a primeira abertura. Para liberar:
    - vá em **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; **ou**
@@ -26,14 +26,14 @@ Baixe o arquivo do seu sistema, na pasta [app](app).
 
 **Windows**
 
-1. Baixe **[Contacts-v2.20.7-Windows-x64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.7-Windows-x64.zip)** e descompacte a pasta inteira.
-2. Execute **`Contacts.exe`**. *A versão para Windows ainda não foi testada.*
+1. Baixe **[Contacts-v2.20.9-Windows-x64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.9-Windows-x64.zip)** e descompacte a pasta inteira.
+2. Execute **`Contacts.exe`**. *A versão para Windows ainda está em testes.*
 
 **Conferir o download (SHA-256):**
 
 ```
-e825391ddbd69b2cbd18ae75df7bac6f85239fdd06c184a0f665144818628268  Contacts-v2.20.7-macOS-arm64.zip
-8536ffa9fdc99912156abd2d902bdce38715085ba2237b4b8e4c3bee5f655ff5  Contacts-v2.20.7-Windows-x64.zip
+2877bbbcebf104d1e15981da62a60356eb660a56f2b67b75f9a1eb630eac33ac  Contacts-v2.20.9-macOS-arm64.zip
+81fcac37381833a8cb7b5ea5325ab0dd312e2f99a40bf91bcaa96d41fc8a2566  Contacts-v2.20.9-Windows-x64.zip
 ```
 
 ---
@@ -63,7 +63,7 @@ Se existir um `projects2.sqlite` na Mesa e nenhum na pasta do app, o aplicativo 
 
 | Documento | Arquivo |
 |---|---|
-| **Manual do usuário** (v2.20.7): como usar cada tela, backup e problemas comuns | [PDF](docs/Manual-do-usuario-v2.20.7.pdf) |
+| **Manual do usuário** (v2.20.9): como usar cada tela, backup e problemas comuns | [PDF](docs/Manual-do-usuario-v2.20.9.pdf) |
 
 ---
 
