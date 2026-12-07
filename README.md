@@ -27,7 +27,7 @@ Baixe o arquivo do seu sistema, na pasta [app](app).
 **Windows**
 
 1. Baixe **[Contacts-v2.20.9-Windows-x64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.9-Windows-x64.zip)** e descompacte a pasta inteira.
-2. Execute **`Contacts.exe`**. *A versão para Windows ainda está em testes.*
+2. Execute **`Contacts.exe`**.
 
 **Conferir o download (SHA-256):**
 
