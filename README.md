@@ -1,8 +1,8 @@
 # Contacts to Projects
 
-[![Demonstração do Contacts to Projects](media/demo.gif)](media/Contacts-to-Projects-demo-v2.20.7.mp4?raw=true)
+[![Demonstração do Contacts to Projects](media/demo.gif)](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/media/Contacts-to-Projects-demo-v2.20.7.mp4)
 
-**▶ [Baixar o vídeo de demonstração (1 min 18 s)](media/Contacts-to-Projects-demo-v2.20.7.mp4?raw=true)** · *telas reais com dados fictícios*
+**▶ [Baixar o vídeo de demonstração (1 min 18 s)](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/media/Contacts-to-Projects-demo-v2.20.7.mp4)** · *telas reais com dados fictícios*
 
 App gratuito para macOS e Windows que **reúne os projetos dos seus clientes em um só lugar**: o que está atrasado, o que foi conversado, quais oportunidades estão abertas e qual é o próximo passo.
 
@@ -18,7 +18,7 @@ Baixe o arquivo do seu sistema, na pasta [app](app).
 
 **macOS**
 
-1. Baixe **[Contacts-v2.20.7-macOS-arm64.zip](app/Contacts-v2.20.7-macOS-arm64.zip?raw=true)** e descompacte.
+1. Baixe **[Contacts-v2.20.7-macOS-arm64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.7-macOS-arm64.zip)** e descompacte.
 2. Mova o **Contacts.app** para uma pasta sua, onde o app possa gravar o banco de dados.
 3. Abra o app. Como ele não é notarizado pela Apple (assinatura *ad-hoc*), o macOS pode bloquear a primeira abertura. Para liberar:
    - vá em **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**; **ou**
@@ -26,7 +26,7 @@ Baixe o arquivo do seu sistema, na pasta [app](app).
 
 **Windows**
 
-1. Baixe **[Contacts-v2.20.7-Windows-x64.zip](app/Contacts-v2.20.7-Windows-x64.zip?raw=true)** e descompacte a pasta inteira.
+1. Baixe **[Contacts-v2.20.7-Windows-x64.zip](https://raw.githubusercontent.com/a190468/contacts-to-projects/main/app/Contacts-v2.20.7-Windows-x64.zip)** e descompacte a pasta inteira.
 2. Execute **`Contacts.exe`**. *A versão para Windows ainda não foi testada.*
 
 **Conferir o download (SHA-256):**
